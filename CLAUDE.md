@@ -14,6 +14,8 @@
   - On-site scores: `python3 tools/seo_onsite_score.py <crawl-klop.json> <crawl-maxima.json>` (crawl met volledige tekst nodig).
   - Linkprofielen: `python3 tools/seo_links.py <map met Common Crawl-uitsneden> <uitvoer.json>`; de autoriteitsscore (AS) is
     een open alternatief voor Moz DA, geen DA zelf.
+  - Visuele rapportpagina (JUST.LEAD.-ontwerpsysteem: Archivo, wit/zwart/oranje, boogmotief):
+    `python3 tools/seo_rapport_html.py` schrijft `seo-geo/rapport/index.html` (vereist pandoc).
 
 ## Werkwijze
 - Zelfstandig uitvoeren; alleen vragen bij echte twijfel, allow-lists, budgetten, MCC-instellingen,
