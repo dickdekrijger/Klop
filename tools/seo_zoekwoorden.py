@@ -5,7 +5,7 @@ Bronnen (opgehaald 20-12-2026):
 - huidige positie: Google Search Console, 1-6-2026 t/m 15-12-2026, Nederland (DE-termen: Duitsland), beste rankende pagina
 KEI = volume^2 / (concurrentie-index + 1).  Prioriteitsscore = 50% KEI (log-schaal) + 50% relevantie.
 """
-import csv, math, pathlib
+import csv, json, math, pathlib, re
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "seo-geo"
 
@@ -18,7 +18,6 @@ KLOP = [
  ("rubberboot", 4400, 100, 3, "/rubberboten/", "bestaand", "30,5", 5, "rubberboten"),
  ("sloep kopen", 4400, 99, 3, "/sloepen/", "bestaand", "11,6 (/sloepen/?pag=3); 21 (/sloepen/)", 3, "sloepen kopen"),
  ("buitenboordmotor", 3600, 99, 2, "/buitenboordmotoren/", "bestaand", "30,9", 10, "buitenboordmotoren"),
- ("watersport winkel", 3600, 73, 1, "/watersport-winkel/", "bestaand", "3,8 (homepage via Bedrijfsprofiel)", 5, "watersportwinkel (2.400)"),
  ("speedboot", 2400, 24, 3, "/speedboten/", "bestaand", "2,0", 1, "speedboten (2.400)"),
  ("rib boot", 2400, 52, 3, "/ribs/", "nieuw (typepagina)", "8,4 (/grand-ribs/); 19,5 (/rubberboten/)", 3, "rib boten, rib kopen"),
  ("zodiac boot", 1900, 100, 3, "/zodiac/", "bestaand", "6,9", 3, "zodiac rubberboot"),
@@ -69,7 +68,6 @@ MAXIMA = [
  ("maxima 550", 90, 43, 3, "/maxima-550/", "bestaand", "9,1", 1, "maxima 550 elektrisch"),
  ("maxima sloep occasion", 70, 69, 2, "/occasions/", "nieuw (dealervoorraad)", "20,4 (/sloepen/)", 3, "maxima tweedehands"),
  ("maxima dealer", 10, 90, 2, "/dealer-locator/", "bestaand", "3,7 (homepage)", 1, "maxima dealers"),
- ("boot configurator", 10, 0, 2, "/configurator/", "bestaand", "4,4", 1, "sloep samenstellen"),
  ("schaluppe (DE)", 3600, 1, 2, "/de/schaluppen/", "bestaand", "11,7 (Duitsland); schaluppe kaufen 5,6", 5, "schaluppe kaufen (170)"),
  ("elektroboot kaufen (DE)", 720, 48, 2, "/de/elektrischen-schaluppen/", "bestaand", "niet in top 100 (Duitsland)", 10, "elektroboot (1.000)"),
 ]
@@ -112,11 +110,55 @@ def schrijf(naam, rijen):
         pos.append(f"| {i} | {r['zoekwoord']} | {r['positie_nu']} | {('1' if r['doel']==1 else 'top '+str(r['doel']))} | {nl(r['klikken_bij_doel'])} | {r['varianten']} |")
     return "\n".join(md), "\n".join(pos), sum(r["klikken_bij_doel"] for r in rijen)
 
+def voeg_data_toe(plan):
+    """Tabellen uit seo-geo/data (on-site scores en linkprofielen) en scores bij de paginakoppen in hoofdstuk 5."""
+    sc = json.load(open(OUT / "data" / "onsite-scores.json"))
+    lp = json.load(open(OUT / "data" / "linkprofielen.json"))
+    t = ["| Site | Landingspagina | Hoofdzoekwoord | On-site score | Interne links | Grootste verbeterpunten |", "|---|---|---|---:|---:|---|"]
+    for r in sorted(sc, key=lambda r: (r["site"], r["score"] or 0)):
+        mis = sorted(r.get("verbeterpunten", []), key=lambda x: -float(x.rsplit("(-", 1)[1].rstrip(")")))[:3]
+        mis = "; ".join(m.rsplit(" (-", 1)[0] for m in mis) or "geen"
+        t.append(f"| {'Klop' if r['site'] == 'klop' else 'Maxima'} | {r['pagina']} | {r['zoekwoord']} | **{r['score']}%** | {r['inlinks']} | {mis} |")
+    plan = plan.replace("{{TABEL_ONSITE}}", "\n".join(t))
+    naam = {"eigen": "eigen", "dealer": "dealer", "fabrikant": "fabrikant", "platform": "platform", "media": "media"}
+    l = ["| Domein | Soort | AS (0-100) | Linkende domeinen | Sterk (AS 40+) | Aandeel .nl |", "|---|---|---:|---:|---:|---:|"]
+    for r in sorted(lp["profielen"], key=lambda r: -(r["AS"] or 0)):
+        b = "**" if r["groep"] == "eigen" else ""
+        l.append(f"| {b}{r['domein']}{b} | {naam[r['groep']]} | {b}{r['AS']}{b} | {b}{nl(r['linkende_domeinen'])}{b} | {nl(r['sterk_AS40plus'])} | {r['nl_aandeel']}% |")
+    plan = plan.replace("{{TABEL_LINKPROFIEL}}", "\n".join(l))
+    # scores bij de koppen van hoofdstuk 5
+    idx = {(r["site"], r["pagina"]): r for r in sc}
+    modellen = [r["score"] for r in sc if r["site"] == "max" and r["pagina"].startswith("/maxima-")]
+    uit, site, in5 = [], None, False
+    for regel in plan.split("\n"):
+        uit.append(regel)
+        if regel.startswith("## 5."): in5 = True
+        elif regel.startswith("## 6."): in5 = False
+        if regel.startswith("### 5a"): site = "klop"
+        if regel.startswith("### 5b"): site = "max"
+        if not (in5 and regel.startswith("#### ")): continue
+        paden = re.findall(r"`(/[^`]*)`", regel)
+        delen = []
+        for pad in paden:
+            r = idx.get((site, pad)) or idx.get((site, pad.replace("/maxima-600/", "/maxima-600-nieuw/")))
+            if r: delen.append(f"`{pad}` **{r['score']}%** op \"{r['zoekwoord']}\"")
+        if "Modelpagina" in regel:
+            delen.append(f"alle {len(modellen)} gemeten modelpagina's: {min(modellen)} tot {max(modellen)}%")
+        if not delen and "(nieuw)" in regel:
+            delen.append("nieuwe pagina, nog geen score")
+        if "`/ribs/`" in regel:
+            r = idx[("klop", "/grand-ribs/")]; delen.append(f"nu scoort `/grand-ribs/` {r['score']}% op \"rib boot\"")
+        if delen:
+            uit.append("")
+            uit.append("**On-site score:** " + " · ".join(delen))
+    return "\n".join(uit)
+
 zk, pk, kk = schrijf("klop", bouw(KLOP))
 zm, pm, km = schrijf("maxima", bouw(MAXIMA))
 plan = (pathlib.Path(__file__).with_name("seo_plan_bron.md").read_text()
         .replace("{{TABEL_KLOP_ZW}}", zk).replace("{{TABEL_KLOP_POS}}", pk)
         .replace("{{TABEL_MAXIMA_ZW}}", zm).replace("{{TABEL_MAXIMA_POS}}", pm)
         .replace("{{KLIK_KLOP}}", nl(round(kk, -2))).replace("{{KLIK_MAXIMA}}", nl(round(km, -2))))
+plan = voeg_data_toe(plan)
 (OUT / "seo-geo-plan.md").write_text(plan)
 print("klikken bij doel: klop", kk, "maxima", km)

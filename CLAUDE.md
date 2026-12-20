@@ -8,8 +8,12 @@
 ## Waar staat wat
 - `overzicht/`, `pitch/`, `site/`, `bron/`: merk, designsysteem en website (zie README).
 - `maxima-configurator/`: configurator 2.0 met offerte-endpoint (PHP).
-- `seo-geo/`: SEO-GEO-plan 2027 en zoekwoordbestanden. Opnieuw opbouwen met `python3 tools/seo_zoekwoorden.py`
-  (bronteksten in `tools/seo_plan_bron.md`, cijfers in het script).
+- `seo-geo/`: SEO-GEO-plan 2027, vastgestelde zoekwoorden (CSV) en meetdata in `seo-geo/data/`.
+  - Plan opnieuw opbouwen: `python3 tools/seo_zoekwoorden.py` (tekst in `tools/seo_plan_bron.md`, zoekwoorden in het script,
+    tabellen uit `seo-geo/data/`).
+  - On-site scores: `python3 tools/seo_onsite_score.py <crawl-klop.json> <crawl-maxima.json>` (crawl met volledige tekst nodig).
+  - Linkprofielen: `python3 tools/seo_links.py <map met Common Crawl-uitsneden> <uitvoer.json>`; de autoriteitsscore (AS) is
+    een open alternatief voor Moz DA, geen DA zelf.
 
 ## Werkwijze
 - Zelfstandig uitvoeren; alleen vragen bij echte twijfel, allow-lists, budgetten, MCC-instellingen,
