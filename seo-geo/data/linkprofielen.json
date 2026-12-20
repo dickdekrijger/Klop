@@ -1,0 +1,2113 @@
+{
+ "profielen": [
+  {
+   "domein": "klopwatersport.nl",
+   "groep": "eigen",
+   "AS": 30,
+   "hc_rang": 11897569,
+   "linkende_domeinen": 152,
+   "sterk_AS40plus": 21,
+   "nl_aandeel": 78,
+   "top_linkers": [
+    "nieuws.nl",
+    "startkabel.nl",
+    "vrijetijdamsterdam.nl",
+    "sliedrecht24.nl",
+    "kwvdekaag.nl",
+    "varenmagazine.be",
+    "234next.com",
+    "faqt.nl",
+    "neopoleon.com",
+    "nieuw-volendam.nl",
+    "manify.nl",
+    "pieterweening.nl"
+   ]
+  },
+  {
+   "domein": "maximaboats.nl",
+   "groep": "eigen",
+   "AS": 28,
+   "hc_rang": 15004578,
+   "linkende_domeinen": 90,
+   "sterk_AS40plus": 8,
+   "nl_aandeel": 74,
+   "top_linkers": [
+    "nieuws.nl",
+    "marinewaypoints.com",
+    "salonenautico.venezia.it",
+    "pieterweening.nl",
+    "sail2010.nl",
+    "linkspot.nl",
+    "salonnautico.com",
+    "scanboat.com",
+    "bereslim.nl",
+    "boot-holland.nl",
+    "bodenseenautic.de",
+    "hiswatewater.nl"
+   ]
+  },
+  {
+   "domein": "kemperswatersport.nl",
+   "groep": "dealer",
+   "AS": 29,
+   "hc_rang": 12923883,
+   "linkende_domeinen": 52,
+   "sterk_AS40plus": 9,
+   "nl_aandeel": 79,
+   "top_linkers": [
+    "adac.de",
+    "startkabel.nl",
+    "waterkaart.net",
+    "varenmagazine.be",
+    "come2me.nl",
+    "vaartips.nl",
+    "kaagenbraassempromotie.nl",
+    "leimuiden.nl",
+    "startmee.nl",
+    "startvista.nl",
+    "hiswatewater.nl",
+    "onseigenplekje.nl"
+   ]
+  },
+  {
+   "domein": "poelgeest.nl",
+   "groep": "dealer",
+   "AS": 21,
+   "hc_rang": 35143249,
+   "linkende_domeinen": 8,
+   "sterk_AS40plus": 1,
+   "nl_aandeel": 100,
+   "top_linkers": [
+    "vaartips.nl",
+    "maril.nl",
+    "hiswa.nl",
+    "maximaboats.nl",
+    "pvoo.nl",
+    "ttvpecos.nl",
+    "sloepen.nl",
+    "minimax-int.nl"
+   ]
+  },
+  {
+   "domein": "zuidschor.nl",
+   "groep": "dealer",
+   "AS": 24,
+   "hc_rang": 26169043,
+   "linkende_domeinen": 22,
+   "sterk_AS40plus": 2,
+   "nl_aandeel": 55,
+   "top_linkers": [
+    "soleadvance.com",
+    "watermaplive.net",
+    "spinlock.co.uk",
+    "jachthaven.nl",
+    "railblaza.com",
+    "maximaboats.nl",
+    "spinlockusa.com",
+    "wsvw.com",
+    "wasserkarte.net",
+    "radboudproducten.nl",
+    "zuidschor.com",
+    "welkomwolphaartsdijk.nl"
+   ]
+  },
+  {
+   "domein": "vaartlander.nl",
+   "groep": "dealer",
+   "AS": 19,
+   "hc_rang": 44901574,
+   "linkende_domeinen": 5,
+   "sterk_AS40plus": 1,
+   "nl_aandeel": 40,
+   "top_linkers": [
+    "plugboats.com",
+    "maximaboats.nl",
+    "rotterdam-boatshow.com",
+    "riverkore.com",
+    "qualia-tenders.nl"
+   ]
+  },
+  {
+   "domein": "sandenwatersport.nl",
+   "groep": "dealer",
+   "AS": 28,
+   "hc_rang": 15001970,
+   "linkende_domeinen": 95,
+   "sterk_AS40plus": 10,
+   "nl_aandeel": 74,
+   "top_linkers": [
+    "christianne-s-fotoweb.nl",
+    "cn-flex.nl",
+    "erikvenneman.nl",
+    "open-tran.eu",
+    "2link.be",
+    "come2me.nl",
+    "rosadoc.be",
+    "suzuki.nl",
+    "dhch2018.nl",
+    "loutres.be",
+    "vnunet.be",
+    "speelook.nl"
+   ]
+  },
+  {
+   "domein": "boatland.nl",
+   "groep": "dealer",
+   "AS": 18,
+   "hc_rang": 48824087,
+   "linkende_domeinen": 19,
+   "sterk_AS40plus": 2,
+   "nl_aandeel": 74,
+   "top_linkers": [
+    "eigenoverzicht.nl",
+    "scanboat.com",
+    "hiswatewater.nl",
+    "nvequipment.com",
+    "maximaboats.nl",
+    "seastorm-boat.com",
+    "yachtcleaninginternational.nl",
+    "viperpowerboats.com",
+    "deschoneboot.nl",
+    "on-deck.nl",
+    "boottesten.nl",
+    "aluship.nl"
+   ]
+  },
+  {
+   "domein": "brinkswatersport.nl",
+   "groep": "dealer",
+   "AS": 16,
+   "hc_rang": 60087763,
+   "linkende_domeinen": 10,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 100,
+   "top_linkers": [
+    "worldconnection.nl",
+    "jachthaven.nl",
+    "maximaboats.nl",
+    "webbeukers.nl",
+    "boottesten.nl",
+    "topcraft.nl",
+    "boot123.nl",
+    "silverjacht.nl",
+    "sloepen.nl",
+    "excellentwatersport.nl"
+   ]
+  },
+  {
+   "domein": "vandermeijwatersport.nl",
+   "groep": "dealer",
+   "AS": 11,
+   "hc_rang": 88337504,
+   "linkende_domeinen": 1,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 100,
+   "top_linkers": [
+    "maximaboats.nl"
+   ]
+  },
+  {
+   "domein": "schroderwatersport.nl",
+   "groep": "dealer",
+   "AS": 18,
+   "hc_rang": 49294528,
+   "linkende_domeinen": 23,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 78,
+   "top_linkers": [
+    "spinlock.co.uk",
+    "amsterdamheefthet.nl",
+    "marinavolendam.nl",
+    "marinamakkum.nl",
+    "destilleboot.nl",
+    "dorusendoortjerijkers.nl",
+    "maximaboats.nl",
+    "spinlockusa.com",
+    "haba.nl",
+    "radboudproducten.nl",
+    "zonklaar.nl",
+    "topcraft.nl"
+   ]
+  },
+  {
+   "domein": "makmamarine.nl",
+   "groep": "dealer",
+   "AS": 15,
+   "hc_rang": 66506866,
+   "linkende_domeinen": 20,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 85,
+   "top_linkers": [
+    "maril.nl",
+    "hiswa.nl",
+    "jachthaven.nl",
+    "tijdschriftvoorwatergovernance.nl",
+    "destilleboot.nl",
+    "jachtbouw.nl",
+    "antarisboats.com",
+    "lsvgent.be",
+    "makma.nl",
+    "ritmeesteralblasserdam.nl",
+    "aquatec.frl",
+    "boottesten.nl"
+   ]
+  },
+  {
+   "domein": "riveranautic.nl",
+   "groep": "dealer",
+   "AS": 24,
+   "hc_rang": 26428426,
+   "linkende_domeinen": 24,
+   "sterk_AS40plus": 1,
+   "nl_aandeel": 96,
+   "top_linkers": [
+    "hetzeephuisje.nl",
+    "grotebomencheque.nl",
+    "collectiefrima.nl",
+    "tijdschriftvoorwatergovernance.nl",
+    "hunzegat.nl",
+    "scootermotive.nl",
+    "maximaboats.nl",
+    "internetmarketingaudit.nl",
+    "meetingcafe.nl",
+    "zee-aquarium.nl",
+    "lifestylespot.nl",
+    "t-schip.nl"
+   ]
+  },
+  {
+   "domein": "bootcenterwessem.nl",
+   "groep": "dealer",
+   "AS": 12,
+   "hc_rang": 86708146,
+   "linkende_domeinen": 8,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 88,
+   "top_linkers": [
+    "maximaboats.nl",
+    "whaly.com",
+    "webzuid.nl",
+    "schreursbv.nl",
+    "yachtmates.nl",
+    "vcmaasdal.nl",
+    "flexrope.nl",
+    "whalykopen.nl"
+   ]
+  },
+  {
+   "domein": "devalk.nl",
+   "groep": "dealer",
+   "AS": 35,
+   "hc_rang": 5955332,
+   "linkende_domeinen": 116,
+   "sterk_AS40plus": 29,
+   "nl_aandeel": 31,
+   "top_linkers": [
+    "linktr.ee",
+    "trustpilot.com",
+    "manage2sail.com",
+    "startkabel.nl",
+    "coolepagina.nl",
+    "boatinternational.com",
+    "vyncke.org",
+    "superyachtnews.com",
+    "quotenet.nl",
+    "boatdesign.net",
+    "boat24.com",
+    "sailboat-cruising.com"
+   ]
+  },
+  {
+   "domein": "interboat.nl",
+   "groep": "fabrikant",
+   "AS": 16,
+   "hc_rang": 59910833,
+   "linkende_domeinen": 13,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 62,
+   "top_linkers": [
+    "hiswatewater.nl",
+    "jachthaven.nl",
+    "skipper-bootshandel.de",
+    "jachtbouw.nl",
+    "bootvanhetjaar.nl",
+    "i-tee.nl",
+    "interboat.com",
+    "boottesten.nl",
+    "kielwasser-boote.de",
+    "bethebrand.co.in",
+    "jsb-loosdrecht.nl",
+    "drone-pro.nl"
+   ]
+  },
+  {
+   "domein": "antaris.nl",
+   "groep": "fabrikant",
+   "AS": 14,
+   "hc_rang": 68812634,
+   "linkende_domeinen": 5,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 60,
+   "top_linkers": [
+    "maril.nl",
+    "antarisboats.com",
+    "aquatec.frl",
+    "makmamarine.nl",
+    "werfoccasion.nl"
+   ]
+  },
+  {
+   "domein": "maril.nl",
+   "groep": "fabrikant",
+   "AS": 34,
+   "hc_rang": 6746369,
+   "linkende_domeinen": 23,
+   "sterk_AS40plus": 3,
+   "nl_aandeel": 70,
+   "top_linkers": [
+    "wixsite.com",
+    "marinewaypoints.com",
+    "velihavn.no",
+    "startmodus.nl",
+    "watersport-tv.nl",
+    "hiswa.nl",
+    "destilleboot.nl",
+    "onlinezakengids.nl",
+    "antarisboats.com",
+    "nauticus.be",
+    "lsvgent.be",
+    "aquatec.frl"
+   ]
+  },
+  {
+   "domein": "topcraft.nl",
+   "groep": "fabrikant",
+   "AS": 20,
+   "hc_rang": 39290045,
+   "linkende_domeinen": 6,
+   "sterk_AS40plus": 1,
+   "nl_aandeel": 100,
+   "top_linkers": [
+    "come2me.nl",
+    "boottesten.nl",
+    "boatimportholland.nl",
+    "silverjacht.nl",
+    "waterwind.nl",
+    "boatsmen.nl"
+   ]
+  },
+  {
+   "domein": "seafury.nl",
+   "groep": "fabrikant",
+   "AS": 21,
+   "hc_rang": 36872201,
+   "linkende_domeinen": 13,
+   "sterk_AS40plus": 1,
+   "nl_aandeel": 69,
+   "top_linkers": [
+    "vaartips.nl",
+    "hiswatewater.nl",
+    "caravela.pl",
+    "hiswa.nl",
+    "jachthaven.nl",
+    "haarlemcanaltours.com",
+    "destilleboot.nl",
+    "a-hoeve.nl",
+    "boottesten.nl",
+    "boatshowhollandseplassen.nl",
+    "intobusinessleiden.online",
+    "dulonmarine.com"
+   ]
+  },
+  {
+   "domein": "vanvossen.com",
+   "groep": "fabrikant",
+   "AS": 22,
+   "hc_rang": 33702673,
+   "linkende_domeinen": 9,
+   "sterk_AS40plus": 2,
+   "nl_aandeel": 67,
+   "top_linkers": [
+    "plugboats.com",
+    "epropulsion.com",
+    "arka.nl",
+    "jachthaven.nl",
+    "1pt.nl",
+    "ecorecreatie.com",
+    "noorderhome.nl",
+    "boottesten.nl",
+    "zaansesloep.nl"
+   ]
+  },
+  {
+   "domein": "oudhuijzer.nl",
+   "groep": "fabrikant",
+   "AS": 7,
+   "hc_rang": 118149062,
+   "linkende_domeinen": 7,
+   "sterk_AS40plus": 0,
+   "nl_aandeel": 100,
+   "top_linkers": [
+    "boottesten.nl",
+    "topcraft.nl",
+    "boatimportholland.nl",
+    "silverjacht.nl",
+    "waterwind.nl",
+    "saoi.nl",
+    "boatsmen.nl"
+   ]
+  },
+  {
+   "domein": "makma.nl",
+   "groep": "fabrikant",
+   "AS": 24,
+   "hc_rang": 26518111,
+   "linkende_domeinen": 7,
+   "sterk_AS40plus": 1,
+   "nl_aandeel": 71,
+   "top_linkers": [
+    "kwvdekaag.nl",
+    "startmodus.nl",
+    "maril.nl",
+    "antarisboats.com",
+    "aquatec.frl",
+    "makmamarine.nl",
+    "werfoccasion.nl"
+   ]
+  },
+  {
+   "domein": "marktplaats.nl",
+   "groep": "platform",
+   "AS": 70,
+   "hc_rang": 4925,
+   "linkende_domeinen": 4843,
+   "sterk_AS40plus": 889,
+   "nl_aandeel": 67,
+   "top_linkers": [
+    "google.com",
+    "apple.com",
+    "wikipedia.org",
+    "wordpress.org",
+    "europa.eu",
+    "cloudfront.net",
+    "mozilla.org",
+    "blogspot.com",
+    "shopify.com",
+    "bit.ly",
+    "github.io",
+    "squarespace.com"
+   ]
+  },
+  {
+   "domein": "botentekoop.nl",
+   "groep": "platform",
+   "AS": 38,
+   "hc_rang": 3556540,
+   "linkende_domeinen": 118,
+   "sterk_AS40plus": 22,
+   "nl_aandeel": 67,
+   "top_linkers": [
+    "blogspot.com",
+    "startkabel.nl",
+    "coolepagina.nl",
+    "kwvdekaag.nl",
+    "waterkaarten.app",
+    "favos.nl",
+    "dendermonde.be",
+    "come2me.nl",
+    "rosadoc.be",
+    "vaartips.nl",
+    "iamx.eu",
+    "preppers.nl"
+   ]
+  },
+  {
+   "domein": "boot24.com",
+   "groep": "platform",
+   "AS": 39,
+   "hc_rang": 2840264,
+   "linkende_domeinen": 59,
+   "sterk_AS40plus": 10,
+   "nl_aandeel": 3,
+   "top_linkers": [
+    "blogspot.com",
+    "hamburg.de",
+    "twoday.net",
+    "achgut.com",
+    "bauerwilli.com",
+    "fairhelm.com",
+    "trustami.com",
+    "billiger.de",
+    "etailment.de",
+    "navis.it",
+    "blog-g.de",
+    "ancasta.com"
+   ]
+  },
+  {
+   "domein": "yachtall.com",
+   "groep": "platform",
+   "AS": 31,
+   "hc_rang": 9588677,
+   "linkende_domeinen": 98,
+   "sterk_AS40plus": 16,
+   "nl_aandeel": 8,
+   "top_linkers": [
+    "octoparse.com",
+    "7news.com.au",
+    "dumskaya.net",
+    "getdata.io",
+    "accio.com",
+    "ecoticias.com",
+    "prosperity.com",
+    "prlog.ru",
+    "iyba.org",
+    "trans-ocean.org",
+    "marina-kastela.hr",
+    "chomutovky.cz"
+   ]
+  },
+  {
+   "domein": "hiswa.nl",
+   "groep": "platform",
+   "AS": 32,
+   "hc_rang": 8964082,
+   "linkende_domeinen": 350,
+   "sterk_AS40plus": 42,
+   "nl_aandeel": 66,
+   "top_linkers": [
+    "narod.ru",
+    "kwvdekaag.nl",
+    "waterkaarten.app",
+    "kennisnetwerkbiociden.nl",
+    "gitnux.org",
+    "centraalbeheer.nl",
+    "architectenweb.nl",
+    "argophilia.com",
+    "maxvandaag.nl",
+    "superyachtnews.com",
+    "mby.com",
+    "vegatopia.com"
+   ]
+  },
+  {
+   "domein": "anwb.nl",
+   "groep": "media",
+   "AS": 67,
+   "hc_rang": 9821,
+   "linkende_domeinen": 8486,
+   "sterk_AS40plus": 1478,
+   "nl_aandeel": 74,
+   "top_linkers": [
+    "google.com",
+    "apple.com",
+    "wikipedia.org",
+    "wordpress.org",
+    "europa.eu",
+    "cloudfront.net",
+    "blogspot.com",
+    "weebly.com",
+    "outlook.com",
+    "www.gov.uk",
+    "wixsite.com",
+    "trustpilot.com"
+   ]
+  },
+  {
+   "domein": "waterkampioen.nl",
+   "groep": "media",
+   "AS": 24,
+   "hc_rang": 24315299,
+   "linkende_domeinen": 12,
+   "sterk_AS40plus": 3,
+   "nl_aandeel": 83,
+   "top_linkers": [
+    "startkabel.nl",
+    "italie.nl",
+    "linkoverzicht.be",
+    "zeilersforum.nl",
+    "stars-online.nl",
+    "pro3oc.nl",
+    "uwjachtmakelaar.nl",
+    "vaarwinkel.nl",
+    "jachtbouwbartjanbats.nl",
+    "gezinsklik.nl",
+    "vaarwijzer.info",
+    "gvb-online.nl"
+   ]
+  },
+  {
+   "domein": "watersportalmanak.nl",
+   "groep": "media",
+   "AS": 29,
+   "hc_rang": 13543449,
+   "linkende_domeinen": 106,
+   "sterk_AS40plus": 14,
+   "nl_aandeel": 71,
+   "top_linkers": [
+    "retecool.com",
+    "nn.nl",
+    "deds.nl",
+    "fabacademy.org",
+    "noonsite.com",
+    "come2me.nl",
+    "rosadoc.be",
+    "preppers.nl",
+    "kampeermeneer.nl",
+    "dekreupel.nl",
+    "frosken.nl",
+    "jouwpagina.be"
+   ]
+  },
+  {
+   "domein": "sloepennetwerk.nl",
+   "groep": "media",
+   "AS": 34,
+   "hc_rang": 6714892,
+   "linkende_domeinen": 87,
+   "sterk_AS40plus": 25,
+   "nl_aandeel": 83,
+   "top_linkers": [
+    "wixsite.com",
+    "scouting.nl",
+    "archeologieonline.nl",
+    "wandelroutenetwerk.nl",
+    "struinenenvorsen.nl",
+    "waterkaarten.app",
+    "iamsterdam.com",
+    "noord-holland.nl",
+    "hollandskroon.nl",
+    "columbusmagazine.nl",
+    "fietsroutenetwerk.nl",
+    "limes.nl"
+   ]
+  }
+ ],
+ "gap_klop": [
+  [
+   "jachthaven.nl",
+   5,
+   30,
+   [
+    "zuidschor.nl",
+    "sandenwatersport.nl",
+    "brinkswatersport.nl",
+    "makmamarine.nl",
+    "devalk.nl"
+   ]
+  ],
+  [
+   "jachtbouw.nl",
+   3,
+   28,
+   [
+    "kemperswatersport.nl",
+    "makmamarine.nl",
+    "devalk.nl"
+   ]
+  ],
+  [
+   "yachtonline.nl",
+   3,
+   24,
+   [
+    "kemperswatersport.nl",
+    "sandenwatersport.nl",
+    "devalk.nl"
+   ]
+  ],
+  [
+   "radboudproducten.nl",
+   3,
+   24,
+   [
+    "kemperswatersport.nl",
+    "zuidschor.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "topcraft.nl",
+   3,
+   20,
+   [
+    "boatland.nl",
+    "brinkswatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "kalftrailers.com",
+   3,
+   18,
+   [
+    "zuidschor.nl",
+    "sandenwatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "boot123.nl",
+   3,
+   16,
+   [
+    "boatland.nl",
+    "brinkswatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "boatsmen.nl",
+   3,
+   7,
+   [
+    "kemperswatersport.nl",
+    "boatland.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "minimax-int.nl",
+   3,
+   1,
+   [
+    "poelgeest.nl",
+    "boatland.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "vaartips.nl",
+   2,
+   47,
+   [
+    "kemperswatersport.nl",
+    "poelgeest.nl"
+   ]
+  ],
+  [
+   "come2me.nl",
+   2,
+   47,
+   [
+    "kemperswatersport.nl",
+    "sandenwatersport.nl"
+   ]
+  ],
+  [
+   "scanboat.com",
+   2,
+   40,
+   [
+    "boatland.nl",
+    "devalk.nl"
+   ]
+  ],
+  [
+   "hiswatewater.nl",
+   2,
+   39,
+   [
+    "kemperswatersport.nl",
+    "boatland.nl"
+   ]
+  ],
+  [
+   "spinlock.co.uk",
+   2,
+   39,
+   [
+    "zuidschor.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "watersport-tv.nl",
+   2,
+   38,
+   [
+    "kemperswatersport.nl",
+    "sandenwatersport.nl"
+   ]
+  ],
+  [
+   "amsterdamheefthet.nl",
+   2,
+   34,
+   [
+    "kemperswatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "onlinecentro.nl",
+   2,
+   31,
+   [
+    "kemperswatersport.nl",
+    "devalk.nl"
+   ]
+  ],
+  [
+   "stars-online.nl",
+   2,
+   29,
+   [
+    "kemperswatersport.nl",
+    "devalk.nl"
+   ]
+  ],
+  [
+   "destilleboot.nl",
+   2,
+   29,
+   [
+    "schroderwatersport.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "spinlockusa.com",
+   2,
+   27,
+   [
+    "zuidschor.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "wasserkarte.net",
+   2,
+   24,
+   [
+    "kemperswatersport.nl",
+    "zuidschor.nl"
+   ]
+  ],
+  [
+   "zee-aquarium.nl",
+   2,
+   22,
+   [
+    "sandenwatersport.nl",
+    "riveranautic.nl"
+   ]
+  ],
+  [
+   "t-schip.nl",
+   2,
+   19,
+   [
+    "sandenwatersport.nl",
+    "riveranautic.nl"
+   ]
+  ],
+  [
+   "silverjacht.nl",
+   2,
+   16,
+   [
+    "brinkswatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "huizermarina.nl",
+   2,
+   13,
+   [
+    "sandenwatersport.nl",
+    "riveranautic.nl"
+   ]
+  ],
+  [
+   "waterworld.systems",
+   2,
+   12,
+   [
+    "kemperswatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "sailandsolar.nl",
+   2,
+   7,
+   [
+    "kemperswatersport.nl",
+    "schroderwatersport.nl"
+   ]
+  ],
+  [
+   "koppert-aqualand.nl",
+   2,
+   7,
+   [
+    "sandenwatersport.nl",
+    "riveranautic.nl"
+   ]
+  ],
+  [
+   "excellentwatersport.nl",
+   2,
+   5,
+   [
+    "zuidschor.nl",
+    "brinkswatersport.nl"
+   ]
+  ],
+  [
+   "flexrope.nl",
+   2,
+   1,
+   [
+    "schroderwatersport.nl",
+    "bootcenterwessem.nl"
+   ]
+  ]
+ ],
+ "gap_maxima": [
+  [
+   "jachthaven.nl",
+   4,
+   30,
+   [
+    "interboat.nl",
+    "seafury.nl",
+    "vanvossen.com",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "antarisboats.com",
+   4,
+   25,
+   [
+    "antaris.nl",
+    "maril.nl",
+    "makma.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "aquatec.frl",
+   4,
+   23,
+   [
+    "antaris.nl",
+    "maril.nl",
+    "makma.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "werfoccasion.nl",
+   4,
+   15,
+   [
+    "antaris.nl",
+    "maril.nl",
+    "makma.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "maril.nl",
+   3,
+   34,
+   [
+    "antaris.nl",
+    "makma.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "hiswa.nl",
+   3,
+   32,
+   [
+    "maril.nl",
+    "seafury.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "destilleboot.nl",
+   3,
+   29,
+   [
+    "maril.nl",
+    "seafury.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "makmamarine.nl",
+   3,
+   15,
+   [
+    "antaris.nl",
+    "maril.nl",
+    "makma.nl"
+   ]
+  ],
+  [
+   "boatsmen.nl",
+   3,
+   7,
+   [
+    "topcraft.nl",
+    "oudhuijzer.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "startmodus.nl",
+   2,
+   39,
+   [
+    "maril.nl",
+    "makma.nl"
+   ]
+  ],
+  [
+   "jachtbouw.nl",
+   2,
+   28,
+   [
+    "interboat.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "lsvgent.be",
+   2,
+   24,
+   [
+    "maril.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "biesboschmarinadrimmelen.nl",
+   2,
+   19,
+   [
+    "maril.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "boatimportholland.nl",
+   2,
+   17,
+   [
+    "topcraft.nl",
+    "oudhuijzer.nl"
+   ]
+  ],
+  [
+   "silverjacht.nl",
+   2,
+   16,
+   [
+    "topcraft.nl",
+    "oudhuijzer.nl"
+   ]
+  ],
+  [
+   "pro-av.nl",
+   2,
+   14,
+   [
+    "maril.nl",
+    "makmamarine.nl"
+   ]
+  ],
+  [
+   "allesvooruwsloep.nl",
+   2,
+   14,
+   [
+    "maril.nl",
+    "makmamarine.nl"
+   ]
+  ]
+ ],
+ "linkers_klop": [
+  [
+   "nieuws.nl",
+   63
+  ],
+  [
+   "startkabel.nl",
+   60
+  ],
+  [
+   "vrijetijdamsterdam.nl",
+   59
+  ],
+  [
+   "sliedrecht24.nl",
+   55
+  ],
+  [
+   "kwvdekaag.nl",
+   55
+  ],
+  [
+   "varenmagazine.be",
+   52
+  ],
+  [
+   "234next.com",
+   48
+  ],
+  [
+   "faqt.nl",
+   46
+  ],
+  [
+   "neopoleon.com",
+   45
+  ],
+  [
+   "nieuw-volendam.nl",
+   44
+  ],
+  [
+   "manify.nl",
+   44
+  ],
+  [
+   "pieterweening.nl",
+   44
+  ],
+  [
+   "dikketitels.com",
+   43
+  ],
+  [
+   "vriendinnenonline.nl",
+   42
+  ],
+  [
+   "blogbox.be",
+   42
+  ],
+  [
+   "jouwpagina.be",
+   42
+  ],
+  [
+   "debeterewereld.nl",
+   41
+  ],
+  [
+   "linkmee.nl",
+   41
+  ],
+  [
+   "seokicks.de",
+   41
+  ],
+  [
+   "sail2010.nl",
+   41
+  ],
+  [
+   "eigenoverzicht.nl",
+   41
+  ],
+  [
+   "bereslim.nl",
+   39
+  ],
+  [
+   "startvista.nl",
+   39
+  ],
+  [
+   "kiddowz.net",
+   38
+  ],
+  [
+   "hoemannendenken.nl",
+   38
+  ],
+  [
+   "startguide.nl",
+   38
+  ],
+  [
+   "startwall.be",
+   38
+  ],
+  [
+   "schuppe.be",
+   38
+  ],
+  [
+   "superdudes.nl",
+   38
+  ],
+  [
+   "badschuim.eu",
+   38
+  ],
+  [
+   "macrostart.nl",
+   38
+  ],
+  [
+   "no-border.nl",
+   38
+  ],
+  [
+   "scheepvaarthoek.nl",
+   36
+  ],
+  [
+   "crossinternet.nl",
+   35
+  ],
+  [
+   "maril.nl",
+   34
+  ],
+  [
+   "hyde-park.nl",
+   33
+  ],
+  [
+   "sailing-dulce.nl",
+   33
+  ],
+  [
+   "classylife.nl",
+   32
+  ],
+  [
+   "zeilcharter.nl",
+   32
+  ],
+  [
+   "grenzeloos-drenthe.nl",
+   32
+  ],
+  [
+   "hiswa.nl",
+   32
+  ],
+  [
+   "stylecowboys.nl",
+   32
+  ],
+  [
+   "winkelcentro.be",
+   31
+  ],
+  [
+   "girlswhomagazine.nl",
+   30
+  ],
+  [
+   "grandlife.nl",
+   30
+  ],
+  [
+   "exalto.com",
+   30
+  ],
+  [
+   "tijdschriftvoorwatergovernance.nl",
+   29
+  ],
+  [
+   "tipify.nl",
+   29
+  ],
+  [
+   "scootermotive.nl",
+   29
+  ],
+  [
+   "het-andere-spanje.nl",
+   29
+  ],
+  [
+   "hunzegat.nl",
+   29
+  ],
+  [
+   "pieceofmake.nl",
+   28
+  ],
+  [
+   "menfacts.nl",
+   28
+  ],
+  [
+   "opanoma.nl",
+   28
+  ],
+  [
+   "50enzo.nl",
+   28
+  ],
+  [
+   "brigboats.nl",
+   28
+  ],
+  [
+   "maximaboats.nl",
+   28
+  ],
+  [
+   "zucht.be",
+   28
+  ],
+  [
+   "railblaza.com",
+   28
+  ],
+  [
+   "emigreen.eu",
+   27
+  ],
+  [
+   "vanvossentenders.nl",
+   27
+  ],
+  [
+   "theoutdoors.nl",
+   27
+  ],
+  [
+   "mensgoodlife.nl",
+   27
+  ],
+  [
+   "paysdeslacs.be",
+   27
+  ],
+  [
+   "bootmag.be",
+   27
+  ],
+  [
+   "vliegerop.nl",
+   25
+  ],
+  [
+   "bosklopperverhuur.nl",
+   25
+  ],
+  [
+   "tenco.nl",
+   25
+  ],
+  [
+   "kunstbloc.com",
+   25
+  ],
+  [
+   "bikeorganisations.be",
+   24
+  ],
+  [
+   "circusroyal.nl",
+   24
+  ],
+  [
+   "autocleaningroden.nl",
+   24
+  ],
+  [
+   "menquiry.com",
+   24
+  ],
+  [
+   "haaima.nl",
+   24
+  ],
+  [
+   "mobivit.nl",
+   24
+  ],
+  [
+   "slank-en-sterk.nl",
+   24
+  ],
+  [
+   "watersportnet.nl",
+   24
+  ],
+  [
+   "travelgek.nl",
+   24
+  ],
+  [
+   "sea-texel.nl",
+   24
+  ],
+  [
+   "bootselect.nl",
+   24
+  ],
+  [
+   "blogvoorhaar.nl",
+   24
+  ],
+  [
+   "fcufanphoto.nl",
+   24
+  ],
+  [
+   "dekoopjeshoek.nl",
+   23
+  ],
+  [
+   "mannenzaken.be",
+   23
+  ],
+  [
+   "mannencenter.nl",
+   23
+  ],
+  [
+   "geldpedia.nl",
+   23
+  ],
+  [
+   "magworld.nl",
+   23
+  ],
+  [
+   "wellnessresortsittard.nl",
+   22
+  ],
+  [
+   "safe2shop.nl",
+   22
+  ],
+  [
+   "dewereldismooi.nl",
+   22
+  ],
+  [
+   "santosboats.com",
+   22
+  ],
+  [
+   "skatescience.nl",
+   22
+  ],
+  [
+   "boottesten.nl",
+   22
+  ],
+  [
+   "financiele-hulp.nl",
+   21
+  ],
+  [
+   "vakantienieuws.nl",
+   21
+  ],
+  [
+   "trefcon.nl",
+   21
+  ],
+  [
+   "vrijhoorn.nl",
+   21
+  ],
+  [
+   "evoboek.nl",
+   21
+  ],
+  [
+   "bestemminginbeeld.nl",
+   21
+  ],
+  [
+   "mannenaanrader.nl",
+   20
+  ],
+  [
+   "jnwerkhoven.nl",
+   19
+  ],
+  [
+   "krazywolf.com",
+   19
+  ],
+  [
+   "krachtboer.be",
+   19
+  ],
+  [
+   "yachtbrokers4u.com",
+   19
+  ],
+  [
+   "zandhoveninternational.be",
+   19
+  ],
+  [
+   "goingplaces.nl",
+   18
+  ],
+  [
+   "museumscheveningen.nl",
+   18
+  ],
+  [
+   "dutchanglers.nl",
+   18
+  ],
+  [
+   "mannenblog.com",
+   18
+  ],
+  [
+   "klaarvoorhetexamen.nl",
+   18
+  ],
+  [
+   "merellisanne.nl",
+   18
+  ],
+  [
+   "kortingscodericomoda.nl",
+   18
+  ],
+  [
+   "mannenlab.nl",
+   18
+  ],
+  [
+   "globuscruisevakanties.nl",
+   18
+  ],
+  [
+   "staytrendy.nl",
+   17
+  ],
+  [
+   "business-vitality.nl",
+   17
+  ],
+  [
+   "toerismerh.nl",
+   17
+  ],
+  [
+   "deruyteryachting.nl",
+   17
+  ],
+  [
+   "familiedag-activiteiten.nl",
+   16
+  ],
+  [
+   "ja-papa.nl",
+   16
+  ],
+  [
+   "betterandstronger.nl",
+   16
+  ],
+  [
+   "caravandirect24.nl",
+   16
+  ],
+  [
+   "campergevraagd.nl",
+   16
+  ],
+  [
+   "meerovergezondheid.nl",
+   16
+  ],
+  [
+   "hkc-korfbal.nl",
+   16
+  ],
+  [
+   "moodblog.nl",
+   16
+  ],
+  [
+   "grootschip.nl",
+   15
+  ],
+  [
+   "sloepen.nl",
+   15
+  ],
+  [
+   "weekendbarcelonawijzer.nl",
+   14
+  ],
+  [
+   "buitenboordmotor.pro",
+   14
+  ],
+  [
+   "mach3locator.io",
+   14
+  ],
+  [
+   "waterwar.be",
+   14
+  ],
+  [
+   "dulonmarine.com",
+   14
+  ],
+  [
+   "emci.nl",
+   13
+  ],
+  [
+   "bootgevraagd.nl",
+   13
+  ],
+  [
+   "alumacraftnederland.nl",
+   12
+  ],
+  [
+   "mijnnhl.nl",
+   12
+  ],
+  [
+   "autobinnenmaas.nl",
+   10
+  ],
+  [
+   "beastlinks.nl",
+   9
+  ],
+  [
+   "boerderijvakantieheuvelland.nl",
+   9
+  ],
+  [
+   "lobywoutbru.be",
+   9
+  ],
+  [
+   "zwembadcentrumroosendaal.nl",
+   8
+  ],
+  [
+   "reisideeen.nl",
+   8
+  ],
+  [
+   "cruiseplus.nl",
+   7
+  ],
+  [
+   "nova-winch.nl",
+   7
+  ],
+  [
+   "strandzeilen-terschelling.nl",
+   6
+  ],
+  [
+   "gh-yachten.de",
+   6
+  ],
+  [
+   "koistart.nl",
+   6
+  ],
+  [
+   "botenadvertenties.nl",
+   6
+  ],
+  [
+   "kz-biminitops.nl",
+   6
+  ],
+  [
+   "barrysheene.nl",
+   5
+  ],
+  [
+   "watersportholland.nl",
+   4
+  ]
+ ],
+ "linkers_maxima": [
+  [
+   "nieuws.nl",
+   63
+  ],
+  [
+   "marinewaypoints.com",
+   49
+  ],
+  [
+   "salonenautico.venezia.it",
+   47
+  ],
+  [
+   "pieterweening.nl",
+   44
+  ],
+  [
+   "linkspot.nl",
+   41
+  ],
+  [
+   "sail2010.nl",
+   41
+  ],
+  [
+   "scanboat.com",
+   40
+  ],
+  [
+   "salonnautico.com",
+   40
+  ],
+  [
+   "bodenseenautic.de",
+   39
+  ],
+  [
+   "bereslim.nl",
+   39
+  ],
+  [
+   "hiswatewater.nl",
+   39
+  ],
+  [
+   "boot-holland.nl",
+   39
+  ],
+  [
+   "schuppe.be",
+   38
+  ],
+  [
+   "artikelwebsite.nl",
+   38
+  ],
+  [
+   "no-border.nl",
+   38
+  ],
+  [
+   "seamagazine.com",
+   38
+  ],
+  [
+   "scheepvaarthoek.nl",
+   36
+  ],
+  [
+   "crossinternet.nl",
+   35
+  ],
+  [
+   "hyde-park.nl",
+   33
+  ],
+  [
+   "yachthafenpotsdam.de",
+   33
+  ],
+  [
+   "grenzeloos-drenthe.nl",
+   32
+  ],
+  [
+   "customswitchpanels.com",
+   32
+  ],
+  [
+   "parisnauticshow.com",
+   30
+  ],
+  [
+   "tijdschriftvoorwatergovernance.nl",
+   29
+  ],
+  [
+   "scootermotive.nl",
+   29
+  ],
+  [
+   "het-andere-spanje.nl",
+   29
+  ],
+  [
+   "genietenophetwater.nl",
+   29
+  ],
+  [
+   "hunzegat.nl",
+   29
+  ],
+  [
+   "reshark.io",
+   28
+  ],
+  [
+   "bloggen-inside.nl",
+   28
+  ],
+  [
+   "emigreen.eu",
+   27
+  ],
+  [
+   "marine-tech.co.uk",
+   25
+  ],
+  [
+   "bosklopperverhuur.nl",
+   25
+  ],
+  [
+   "barbridgemarine.co.uk",
+   25
+  ],
+  [
+   "kunstbloc.com",
+   25
+  ],
+  [
+   "samen-op-vakantie.nl",
+   24
+  ],
+  [
+   "bikeorganisations.be",
+   24
+  ],
+  [
+   "circusroyal.nl",
+   24
+  ],
+  [
+   "mallorca-airport.nl",
+   24
+  ],
+  [
+   "haaima.nl",
+   24
+  ],
+  [
+   "watersportnet.nl",
+   24
+  ],
+  [
+   "travelgek.nl",
+   24
+  ],
+  [
+   "bryz.nl",
+   24
+  ],
+  [
+   "sea-texel.nl",
+   24
+  ],
+  [
+   "lavietara.nl",
+   24
+  ],
+  [
+   "bootselect.nl",
+   24
+  ],
+  [
+   "circussalto.nl",
+   24
+  ],
+  [
+   "fcufanphoto.nl",
+   24
+  ],
+  [
+   "tlharveymarine.com",
+   22
+  ],
+  [
+   "safe2shop.nl",
+   22
+  ],
+  [
+   "skatescience.nl",
+   22
+  ],
+  [
+   "boottesten.nl",
+   22
+  ],
+  [
+   "allinclusivevakantie.com",
+   21
+  ],
+  [
+   "trefcon.nl",
+   21
+  ],
+  [
+   "vrijhoorn.nl",
+   21
+  ],
+  [
+   "vaartlander.nl",
+   19
+  ],
+  [
+   "jnwerkhoven.nl",
+   19
+  ],
+  [
+   "krachtboer.be",
+   19
+  ],
+  [
+   "yachtbrokers4u.com",
+   19
+  ],
+  [
+   "zandhoveninternational.be",
+   19
+  ],
+  [
+   "goingplaces.nl",
+   18
+  ],
+  [
+   "boatland.nl",
+   18
+  ],
+  [
+   "klaarvoorhetexamen.nl",
+   18
+  ],
+  [
+   "kortingscodericomoda.nl",
+   18
+  ],
+  [
+   "business-vitality.nl",
+   17
+  ],
+  [
+   "toerismerh.nl",
+   17
+  ],
+  [
+   "deruyteryachting.nl",
+   17
+  ],
+  [
+   "familiedag-activiteiten.nl",
+   16
+  ],
+  [
+   "caravandirect24.nl",
+   16
+  ],
+  [
+   "spitpan.nl",
+   16
+  ],
+  [
+   "mooi-dees.nl",
+   15
+  ],
+  [
+   "blsmarinegroup.co.uk",
+   15
+  ],
+  [
+   "grootschip.nl",
+   15
+  ],
+  [
+   "weekendbarcelonawijzer.nl",
+   14
+  ],
+  [
+   "travelertips.nl",
+   14
+  ],
+  [
+   "sfm-reizen.nl",
+   14
+  ],
+  [
+   "tweedehandswatersport.nl",
+   13
+  ],
+  [
+   "emci.nl",
+   13
+  ],
+  [
+   "bootcenterwessem.nl",
+   12
+  ],
+  [
+   "waterwind.nl",
+   12
+  ],
+  [
+   "alumacraftnederland.nl",
+   12
+  ],
+  [
+   "autobinnenmaas.nl",
+   10
+  ],
+  [
+   "hofstaetter-automobile.at",
+   9
+  ],
+  [
+   "saoi.nl",
+   9
+  ],
+  [
+   "zwembadcentrumroosendaal.nl",
+   8
+  ],
+  [
+   "cruiseplus.nl",
+   7
+  ],
+  [
+   "strandzeilen-terschelling.nl",
+   6
+  ],
+  [
+   "koistart.nl",
+   6
+  ],
+  [
+   "barrysheene.nl",
+   5
+  ],
+  [
+   "watersportholland.nl",
+   4
+  ]
+ ],
+ "klop_en_maxima_onderling": [
+  true,
+  false
+ ]
+}
