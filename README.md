@@ -8,6 +8,7 @@ Herpositionering "Vaar je vrijheid." Alles op één plek.
 | `site/index.html` | De klikbare website (213 boten), met de showroom centraal op de homepage |
 | `bron/` | Ruwe bronbestanden uit de ontwerpen: recap, brandbook, merkuitingen (boards + beeld) en designsysteem (tokens, iconen, logo's, componenten) |
 | `tools/` | Scripts om alles opnieuw te bouwen |
+| `seo-geo/` | SEO-GEO-plan 2027 voor Klop en Maxima: zoekwoorden, posities, optimalisaties per pagina, linkbuilding en GEO (`seo-geo-plan.md`, CSV's per merk) |
 | `maxima-configurator/` | Maxima-configurator 2.0 voor alle 32 modellen, gekoppeld aan de site (zie de README in die map) |
 
 ## Opnieuw bouwen

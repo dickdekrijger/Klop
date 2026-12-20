@@ -1,0 +1,30 @@
+zoekwoord;volume;concurrentie;kei;relevantie;score;prioriteit;landingspagina;status;positie_nu;doel;klikken_bij_doel;varianten
+sloep;6600;72;596712;3;92;A;/sloepen/;bestaand;7,8;3;660;sloepen
+kajuitboot;1300;30;54516;3;85;A;/kajuitboten/;bestaand;7,0;3;130;kajuit boot (170), boot met kajuit (140)
+schaluppe (DE);3600;1;6480000;2;83;A;/de/schaluppen/;bestaand;"11,7 (Duitsland); schaluppe kaufen 5,6";5;198;schaluppe kaufen (170)
+tender boot;720;97;5290;3;77;A;/sloepen-en-tenders/;bestaand;5,1;3;72;tender kopen (90), tender boot kopen (50)
+tender sloep;590;99;3481;3;76;A;/sloepen-en-tenders/;bestaand;6,1;3;59;tender met kajuit (20)
+elektrische sloep;590;96;3589;3;76;A;/elektrische-sloepen/;bestaand;10,0;3;59;sloep elektrisch (70), elektrische tender (50)
+maxima sloep;480;60;3777;3;76;A;/sloepen/;bestaand;"1,7 (homepage); 6,3 (/sloepen/)";1;134;maxima sloepen, maxima sloep kopen
+maxima boats;390;50;2982;3;76;A;/;bestaand;"1,2-1,7 (diverse URL's); homepage gem. 9,0";1;109;maximaboats, maxima boten
+maxima boot;390;41;3621;3;76;A;/;bestaand;"5,4 (homepage); 2,6 (/sloepen-en-tenders/)";1;109;boot maxima
+sloep met kajuit;320;51;1969;3;74;B;/kajuitboten/;bestaand;30,3;3;32;tender sloep met kajuit
+maxima 800 cabin;320;47;2133;3;74;B;/maxima-800-cabin/;bestaand;1,5;1;90;maxima cabin 800
+maxima 620 retro;260;53;1252;3;73;B;/maxima-620-retro-mc/;bestaand;9,7;1;73;maxima 620 retro mc, prijs
+kajuitsloep;260;47;1408;3;73;B;/kajuitboten/;bestaand;48,4;3;26;kajuitsloep 4 slaapplaatsen
+maxima 740;210;46;938;3;72;B;/maxima-740/;bestaand;11,8;1;59;maxima 740 tender, te koop
+maxima 630;210;50;865;3;72;B;/maxima-630/ (herstellen);bestaand, nu 404;9,9 (verdeeld over 4 URL's);1;59;maxima 630 elektrisch
+maxima 720 retro;210;41;1050;3;72;B;/maxima-720-retro/;bestaand;15,9;1;59;maxima 720 retro prijs
+maxima 600;210;53;817;3;71;B;/maxima-600/ (herstellen);bestaand, nu 404;10,7 (op de 404-URL);1;59;maxima 600 sloep, maxima 600 tender
+maxima 840;170;38;741;3;71;B;/maxima-840/;bestaand;2,3;1;48;maxima 840 tender
+maxima 730;140;46;417;3;69;B;/maxima-730/;bestaand;9,8;1;39;maxima 730 tender, 730i
+nieuwe sloep kopen;140;61;316;3;68;B;/sloepen/;bestaand;niet in top 100;5;8;sloep kopen nieuw (140)
+maxima 550;90;43;184;3;67;B;/maxima-550/;bestaand;9,1;1;25;maxima 550 elektrisch
+elektroboot kaufen (DE);720;48;10580;2;63;B;/de/elektrischen-schaluppen/;bestaand;niet in top 100 (Duitsland);10;14;elektroboot (1.000)
+elektrische boot;480;100;2281;2;58;C;/elektrische-sloepen/;bestaand;17,7;5;26;elektrische boot kopen (140), fluisterboot kopen (140)
+luxe sloep;320;88;1151;2;56;C;/sloepen-en-tenders/;bestaand;35,7 (/sloepen/);5;18;luxe tender sloep
+cabin cruiser;140;20;933;2;55;C;/cabin-cruisers/;bestaand;4,7;3;14;cabin cruiser te koop (70), cabincruiser
+kajuitboot met slaapplaatsen;110;55;216;2;50;C;/kajuitboten/;bestaand;1,8;1;31;boot met slaapplaatsen (90)
+boot configurator;10;0;100;2;48;C;/configurator/;bestaand;4,4;1;3;sloep samenstellen
+maxima sloep occasion;70;69;70;2;47;C;/occasions/;nieuw (dealervoorraad);20,4 (/sloepen/);3;7;maxima tweedehands
+maxima dealer;10;90;1;2;34;C;/dealer-locator/;bestaand;3,7 (homepage);1;3;maxima dealers
